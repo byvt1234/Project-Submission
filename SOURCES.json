@@ -56,14 +56,6 @@
     "submission_filtered": true
   },
   {
-    "path": "협업 프로젝트/RunStop",
-    "source": "https://github.com/hurwan0629/RunStop",
-    "branch": "main",
-    "commit": "3f1c4dbd479f556b3d26399be44f0844d2d894f0",
-    "tree": "74f5c0d2944c0a6e3d31822698d207c329291435",
-    "submission_filtered": true
-  },
-  {
     "path": "개인·실습 프로젝트/pm25-LSTM",
     "source": "https://github.com/byvt1234/pm25-LSTM",
     "branch": "main",

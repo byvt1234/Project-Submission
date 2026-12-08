@@ -19,7 +19,6 @@
 
 | 프로젝트 | 내용 |
 | --- | --- |
-| [RunStop](%ED%98%91%EC%97%85%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/RunStop) | 사용자 맞춤형 러닝·보행 경로 추천 |
 | [WebRTC-PGH](%ED%98%91%EC%97%85%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/WebRTC-PGH) | WebRTC 화상 통신·채팅 팀과제의 본인 작업 |
 | [guardians-moonlight](%ED%98%91%EC%97%85%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/guardians-moonlight) | 월하사신: 타워 디펜스·강화학습 |
 | [Outstagram](%ED%98%91%EC%97%85%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/Outstagram) | SNS 서비스 팀 원본 |
