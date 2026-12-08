@@ -22,7 +22,6 @@
 | [WebRTC-PGH](%ED%98%91%EC%97%85%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/WebRTC-PGH) | WebRTC 화상 통신·채팅 팀과제의 본인 작업 |
 | [guardians-moonlight](%ED%98%91%EC%97%85%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/guardians-moonlight) | 월하사신: 타워 디펜스·강화학습 |
 | [Outstagram](%ED%98%91%EC%97%85%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/Outstagram) | SNS 서비스 팀 원본 |
-| [Outstagram-personal-fork](%ED%98%91%EC%97%85%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/Outstagram-personal-fork) | SNS 서비스 개인 포크 버전 |
 | [lang-chain-mid-project-subject](%ED%98%91%EC%97%85%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/lang-chain-mid-project-subject) | OpenCV·CNN 기반 얼굴 인식·AR 필터 팀과제 |
 
 ## 실행과 자료 안내
