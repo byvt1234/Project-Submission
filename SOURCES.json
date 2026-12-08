@@ -102,5 +102,17 @@
     "source": "local:0_HomwWork",
     "snapshot_date": "2026-12-08",
     "submission_filtered": true
+  },
+  {
+    "path": "협업 프로젝트/lang-chain-mid-project-subject",
+    "source": "https://github.com/hurwan0629/lang-chain-mid-project-subject",
+    "branch": "main",
+    "commit": "d8722e130c0c1543069ec7a36f5e6cadd485b176",
+    "tree": "239fedf10620a6117f28bed622ae43bd1c0645d3",
+    "snapshot_date": "2026-12-08",
+    "submission_filtered": true,
+    "source_files": 22,
+    "excluded_files": 837,
+    "exclusion_note": "Face images, model weights, original media/PDF and IDE settings omitted."
   }
 ]

@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.idea/
+.venv/
+venv/
+__pycache__/
+*.pyc
+FC/CAP/face_dataset/
+*.pth
+*.pt
+*.onnx
+*.pdf
