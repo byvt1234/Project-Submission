@@ -1,0 +1,81 @@
+"""Shared constants for the Wolha Sasin demo."""
+
+SCREEN_WIDTH = 1280
+SCREEN_HEIGHT = 840
+FPS = 60
+
+MAP_WIDTH = 20
+MAP_HEIGHT = 15
+SLOT_COUNT = 24
+MAX_STAGES = 30
+COMBAT_SPEEDS = (1.0, 1.5, 2.0, 5.0)
+SIMULATION_STEP = 1.0 / 120.0
+# 마지막 악귀 처치 후 공격 연출이 끝나고 빈 게임판을 보여주는 시간(초, 게임 시간 기준).
+WAVE_CLEAR_DELAY = 0.7
+
+INITIAL_LIFE = 20
+INITIAL_GOLD = 200
+MAX_ACTIONS_PER_WAVE = 20
+
+SUMMON_COST = 100
+SELL_REFUND_RATE = 0.6
+MAX_TOWER_LEVEL = 5
+UPGRADE_COSTS = {1: 60, 2: 100, 3: 160, 4: 250}
+LEVEL_DAMAGE_MULTIPLIERS = {1: 1.0, 2: 1.6, 3: 2.4, 4: 4.0, 5: 5.5}
+
+KILL_GOLD = 5
+BOSS_KILL_GOLD = 100
+CLEAR_GOLD_BASE = 70
+CLEAR_GOLD_PER_STAGE = 5
+CLEAR_GOLD_BONUS = 50
+CLEAR_GOLD_BONUS_STAGES = frozenset({5, 10, 15, 20, 25, 26, 27, 28, 29, 30})
+
+GRID_ORIGIN = (42, 126)
+CELL_SIZE = 42
+# 오른쪽 관리 패널: 맨 오른쪽 슬롯(클릭 영역 x≈959)과 겹치지 않도록 왼쪽 끝을 964로 둡니다.
+PANEL_X = 964
+PANEL_WIDTH = 276
+
+# 맵은 data/map.json에 기록된 원본 이미지 픽셀을 기준으로 합니다. 전투 거리만
+# 기존 밸런스를 유지할 수 있도록 이 값으로 게임 단위로 환산합니다.
+MAP_COMBAT_PIXELS_PER_UNIT = 42.0
+MAP_DEBUG_DEFAULT = False
+
+# 벽화 → 배치 칸 소환 연출. 초 단위와 색상은 여기서 조절합니다.
+SUMMON_WAKE_SECONDS = 0.2
+SUMMON_TRAVEL_SECONDS = 0.4
+SUMMON_GATHER_SECONDS = 0.4
+SUMMON_TOTAL_SECONDS = SUMMON_WAKE_SECONDS + SUMMON_TRAVEL_SECONDS + SUMMON_GATHER_SECONDS
+SUMMON_CORE_COLOR = (255, 255, 248)
+SUMMON_GLOW_COLOR = (255, 229, 145)
+MURAL_ORIGINS = {
+    # 맵 원본 픽셀: 벽화 속 각 수호신의 중심(현무 · 백호 · 청룡 · 주작).
+    # 길가 수풀이나 벽 하단이 아닌, 빛이 깨어나는 그림 본체에서 출발합니다.
+    "ICE": (282, 290),
+    "ARCHER": (480, 285),
+    "LIGHTNING": (705, 286),
+    "CANNON": (930, 285),
+}
+
+COLOR_BLACK = (7, 9, 18)
+COLOR_WHITE = (246, 247, 252)
+COLOR_GRAY = (128, 139, 162)
+COLOR_PANEL = (25, 31, 49)
+COLOR_PANEL_DARK = (15, 19, 32)
+COLOR_BLUE = (88, 142, 197)
+COLOR_NAVY = (20, 31, 61)
+COLOR_MOON = (242, 232, 186)
+COLOR_GOLD = (236, 196, 95)
+COLOR_MINT = (121, 210, 196)
+COLOR_RED = (216, 85, 104)
+COLOR_GREEN = (124, 200, 132)
+COLOR_PURPLE = (117, 77, 145)
+COLOR_CYAN = (132, 218, 238)
+COLOR_YELLOW = (245, 220, 96)
+
+# 달빛 한옥 테마: 패널·버튼 테두리와 바탕
+COLOR_FRAME_GOLD = (176, 146, 82)
+COLOR_FRAME_INNER = (92, 78, 52)
+COLOR_BUTTON = (34, 42, 72)
+COLOR_BUTTON_HOVER = (58, 68, 108)
+COLOR_OVERLAY = (5, 8, 20, 165)

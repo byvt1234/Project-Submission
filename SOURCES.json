@@ -1,0 +1,122 @@
+[
+  {
+    "path": "개인·실습 프로젝트/Study-Management",
+    "source": "https://github.com/byvt1234/Study-Management",
+    "branch": "main",
+    "commit": "efe1fec5d07a7bd30da5a40ed37e766458fee49c",
+    "tree": "21cdf6453888744b1f406a45802a515e87cedd0f",
+    "submission_filtered": true
+  },
+  {
+    "path": "개인·실습 프로젝트/mysite",
+    "source": "https://github.com/byvt1234/mysite",
+    "branch": "master",
+    "commit": "f7d37c9ac6ac7ceb71ba96978187e4d5a8e8cc3d",
+    "tree": "1b6c36b73ccd5e839966d4cbee21603b47a2db65",
+    "submission_filtered": true
+  },
+  {
+    "path": "개인·실습 프로젝트/stayhub-hotel-reservation",
+    "source": "https://github.com/byvt1234/stayhub-hotel-reservation",
+    "branch": "main",
+    "commit": "f7d9533cc1216f776140e5a5558329b5aa9144da",
+    "tree": "a1ffac11364f25decdd1bdc687d89a5480449431",
+    "submission_filtered": true
+  },
+  {
+    "path": "개인·실습 프로젝트/Server",
+    "source": "https://github.com/byvt1234/Server",
+    "branch": "main",
+    "commit": "82b1ae0d1927077a6ddbe650f928be33a445309d",
+    "tree": "564c13edcca87732ff3b57c3f4c6e719a7162f33",
+    "submission_filtered": true
+  },
+  {
+    "path": "개인·실습 프로젝트/맛집소개-홈페이지",
+    "source": "https://github.com/byvt1234/-",
+    "branch": "master",
+    "commit": "528ad79f1348d15f32a8fdd3d562992713e51d56",
+    "tree": "09557b0435c3439ef4f4295b944917256590c70b",
+    "submission_filtered": true
+  },
+  {
+    "path": "협업 프로젝트/Outstagram",
+    "source": "https://github.com/hurwan0629/Outstagram",
+    "branch": "main",
+    "commit": "fc71bb0b9b277f3d7311e09f1227ffaa72a48dbf",
+    "tree": "900edb539b9bf77a31dcf83da62d6148079165bb",
+    "submission_filtered": true
+  },
+  {
+    "path": "협업 프로젝트/Outstagram-personal-fork",
+    "source": "https://github.com/byvt1234/Outstagram",
+    "branch": "main",
+    "commit": "769b983e236db1dfcddc365e3e9f1c82a715f69e",
+    "tree": "30afe0fbcb1fbcfd4b3e3d4e98f88537c58605ef",
+    "submission_filtered": true
+  },
+  {
+    "path": "협업 프로젝트/potato-land",
+    "source": "https://github.com/hurwan0629/potato-land",
+    "branch": "main",
+    "commit": "45767abefab15a4a5f016036a92c853eff6f05cb",
+    "tree": "451806a03f740f482841648189108a274a0f4f6a",
+    "submission_filtered": true
+  },
+  {
+    "path": "협업 프로젝트/RunStop",
+    "source": "https://github.com/hurwan0629/RunStop",
+    "branch": "main",
+    "commit": "3f1c4dbd479f556b3d26399be44f0844d2d894f0",
+    "tree": "74f5c0d2944c0a6e3d31822698d207c329291435",
+    "submission_filtered": true
+  },
+  {
+    "path": "개인·실습 프로젝트/pm25-LSTM",
+    "source": "https://github.com/byvt1234/pm25-LSTM",
+    "branch": "main",
+    "commit": "c2955065ec5bfffa12016023b99c1cdaa5d01d2b",
+    "snapshot_date": "2026-12-08",
+    "included_files": 14,
+    "excluded_files": 10,
+    "filtered_snapshot": true,
+    "submission_filtered": true
+  },
+  {
+    "path": "개인·실습 프로젝트/nsmc-bert-sentiment",
+    "source": "https://github.com/byvt1234/nsmc-bert-sentiment",
+    "branch": "main",
+    "commit": "7841a182e6c6329146ecd59b13f3d2b6123560c1",
+    "snapshot_date": "2026-12-08",
+    "included_files": 14,
+    "excluded_files": 0,
+    "filtered_snapshot": true,
+    "submission_filtered": true
+  },
+  {
+    "path": "협업 프로젝트/guardians-moonlight",
+    "source": "https://github.com/moon-light-6/guardians-moonlight",
+    "branch": "main",
+    "commit": "d86ff2dbc54ce4f2ec0fc3fe3822b417321e0b86",
+    "snapshot_date": "2026-12-08",
+    "included_files": 565,
+    "excluded_files": 210,
+    "filtered_snapshot": true,
+    "submission_filtered": true
+  },
+  {
+    "path": "협업 프로젝트/WebRTC-PGH",
+    "source": "local:WebRTC/WebRTC_PGH",
+    "snapshot_date": "2026-12-08",
+    "included_files": 13,
+    "excluded_files": 1,
+    "filtered_snapshot": true,
+    "submission_filtered": true
+  },
+  {
+    "path": "개인·실습 프로젝트/0_HomwWork",
+    "source": "local:0_HomwWork",
+    "snapshot_date": "2026-12-08",
+    "submission_filtered": true
+  }
+]

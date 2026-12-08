@@ -1,0 +1,38 @@
+.venv/
+.hf-cache/
+data/
+outputs/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local environment and editor state
+venv/
+env/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+requirements-local-lock.txt
+
+# Secrets: use placeholders in .env.example if needed
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+token.json
+
+# Downloaded data, model weights, training artifacts and archives
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+*.log
+*.zip
+wandb/
+runs/
