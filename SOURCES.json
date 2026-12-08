@@ -56,14 +56,6 @@
     "submission_filtered": true
   },
   {
-    "path": "협업 프로젝트/potato-land",
-    "source": "https://github.com/hurwan0629/potato-land",
-    "branch": "main",
-    "commit": "45767abefab15a4a5f016036a92c853eff6f05cb",
-    "tree": "451806a03f740f482841648189108a274a0f4f6a",
-    "submission_filtered": true
-  },
-  {
     "path": "협업 프로젝트/RunStop",
     "source": "https://github.com/hurwan0629/RunStop",
     "branch": "main",
